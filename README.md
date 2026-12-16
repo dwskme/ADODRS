@@ -2,6 +2,38 @@
 
 End-to-end driving perception pipeline built on **Ultralytics YOLO11 / YOLOv8 / RT-DETR** and **BDD100K**, supporting custom training, **ByteTrack** multi-object video tracking, and automatic **CUDA / Apple Silicon MPS / CPU** acceleration.
 
+
+
+## Demo
+
+![train_batch0.jpg](results/train6/train_batch0.jpg)
+
+![val_batch0_labels.jpg](results/train6/val_batch0_labels.jpg)
+
+![train_batch1.jpg](results/train6/train_batch1.jpg)
+
+![val_batch1_labels.jpg](results/train6/val_batch1_labels.jpg)
+
+![train_batch2.jpg](results/train6/train_batch2.jpg)
+
+![val_batch2_labels.jpg](results/train6/val_batch2_labels.jpg)
+
+![labels.jpg](results/train6/labels.jpg)
+
+![val_batch0_pred.jpg](results/train6/val_batch0_pred.jpg)
+
+![val_batch1_labels.jpg](results/train6/val_batch1_labels.jpg)
+
+![val_batch1_pred.jpg](results/train6/val_batch1_pred.jpg)
+
+![val_batch2_labels.jpg](results/train6/val_batch2_labels.jpg)
+
+![val_batch2_pred.jpg](results/train6/val_batch2_pred.jpg)
+
+![labels_correlogram.jpg](results/train6/labels_correlogram.jpg)
+
+![Video Tested.](results/output.gif)
+
 ---
 
 ## Features
