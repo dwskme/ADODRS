@@ -6,33 +6,18 @@ End-to-end driving perception pipeline built on **Ultralytics YOLO11 / YOLOv8 / 
 
 ## Demo
 
-![train_batch0.jpg](results/train6/train_batch0.jpg)
+<p align="center">
+  <img src="results/output.gif" alt="ADODRS Video Detection Demo" width="600">
+</p>
 
-![val_batch0_labels.jpg](results/train6/val_batch0_labels.jpg)
+<details>
+<summary>Training & Validation Samples</summary>
 
-![train_batch1.jpg](results/train6/train_batch1.jpg)
+| Validation Predictions | Dataset Label Distribution |
+| :---: | :---: |
+| ![Validation Predictions](results/train6/val_batch0_pred.jpg) | ![Labels](results/train6/labels.jpg) |
 
-![val_batch1_labels.jpg](results/train6/val_batch1_labels.jpg)
-
-![train_batch2.jpg](results/train6/train_batch2.jpg)
-
-![val_batch2_labels.jpg](results/train6/val_batch2_labels.jpg)
-
-![labels.jpg](results/train6/labels.jpg)
-
-![val_batch0_pred.jpg](results/train6/val_batch0_pred.jpg)
-
-![val_batch1_labels.jpg](results/train6/val_batch1_labels.jpg)
-
-![val_batch1_pred.jpg](results/train6/val_batch1_pred.jpg)
-
-![val_batch2_labels.jpg](results/train6/val_batch2_labels.jpg)
-
-![val_batch2_pred.jpg](results/train6/val_batch2_pred.jpg)
-
-![labels_correlogram.jpg](results/train6/labels_correlogram.jpg)
-
-![Video Tested.](results/output.gif)
+</details>
 
 ---
 
